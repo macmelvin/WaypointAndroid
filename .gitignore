@@ -1,0 +1,25 @@
+# Build outputs
+build/
+app/build/
+.gradle/
+.idea/
+*.iml
+captures/
+.cxx/
+.externalNativeBuild/
+# Local machine config
+local.properties
+# Signing keys and release artifacts (never publish)
+*.keystore
+*.jks
+*.apk
+*.aab
+*.apk.idsig
+*.dex
+*.class
+# Secrets
+.env
+.env.*
+google-services.json
+# OS
+.DS_Store
